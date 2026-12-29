@@ -14,6 +14,8 @@ python3 "$STUDIO" preview ref-set ref-jo ref-len --profile "$PROFILE"
 
 `preview` uses the CLI schema dry-run and sends no generation. The CLI may require a signed-in profile to preview. Use `preview ep-01 --profile "$PROFILE"` only after the actual references exist. `design` and `check` are fully offline. A show with supplied references can skip paid images entirely. Only quote the missing targets.
 
+For an optional [Starter](starter.md), `ref-exterior-<variant>` and `opening-<variant>` are independent targets. Review the exterior image before quoting the shot. An episode quote never includes either target.
+
 ## Quote the exact batch
 
 ```sh

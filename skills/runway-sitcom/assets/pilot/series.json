@@ -15,6 +15,16 @@
     ],
     "axis": "Master from the guest side toward the mail grid. Keep all coverage on the lobby side of the counter line. Clear aisle to the right."
   },
+  "starter": {
+    "duration": 4,
+    "exterior": "A two-story roadside airport motel with a single glazed lobby entrance under a shallow blue canopy.",
+    "match": "Through the ground-floor glass, two brass lamps frame the walnut counter and the mail grid remains on the left.",
+    "move": "Start across the forecourt. Pan right past one parked shuttle, then ease towards the lobby entrance.",
+    "light": {
+      "night": "Night. Warm pools of tungsten light on the empty sidewalk."
+    },
+    "sound": "location"
+  },
   "cast": [
     {
       "id": "jo",

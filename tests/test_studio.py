@@ -220,7 +220,7 @@ class Budget(unittest.TestCase):
             files = [args[i + 1] for i, v in enumerate(args) if v == "--references"]
             body = dict(model=args[3], ratio=args[5], promptText=args[7])
             if files:
-                body.update(duration=23, audio=True, references=[{"uri": f} for f in files])
+                body.update(duration=int(args[args.index("--duration")+1]), audio=True, references=[{"uri": f} for f in files])
             return dict(
                 body=body,
                 endpoint="/v1/" + args[1].replace("-", "_"),
@@ -240,6 +240,28 @@ class Budget(unittest.TestCase):
 
     def submissions(self):
         return sum("--no-wait" in args for args in self.calls)
+
+    def test_starter_is_separate_and_reusable(self):
+        exterior = studio.prepare(self.s, ["ref-exterior-night"], "demo")
+        self.assertEqual(exterior[0]["refs"], [])
+        self.assertFalse(self.submissions())
+        with self.assertRaises(ValueError):
+            studio.prepare(self.s, ["opening-night"], "demo")
+        image = Path("refs/exterior-night.png")
+        image.write_bytes(b"\x89PNG\r\n\x1a\nfacade")
+        batch = studio.prepare(self.s, ["opening-night"], "demo")
+        self.assertEqual([Path(x).name for x in batch[0]["refs"]], [image.name])
+        total, code = jobs.quote("demo", batch)
+        self.assertEqual(total, 40)
+        self.assertEqual(self.batch()[0]["duration"], 23)
+        with self.assertRaises(ValueError):
+            jobs.submit("demo", batch, 39, code)
+        self.assertFalse(self.submissions())
+        jobs.submit("demo", batch, total, code)
+        self.assertTrue(Path("videos/opening-night.mp4").exists())
+        with self.assertRaises(ValueError):
+            jobs.quote("demo", batch)
+        self.assertEqual(self.submissions(), 1)
 
     def test_design_from_scratch(self):
         studio.init("blank", False)

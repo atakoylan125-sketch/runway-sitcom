@@ -23,11 +23,13 @@ FILES = (
     "references/judges.md",
     "references/runway.md",
     "references/us90s.md",
+    "references/starter.md",
     "scripts/install.py",
     "scripts/judges.py",
     "scripts/runway_jobs.py",
     "scripts/scriptbook.py",
     "scripts/studio.py",
+    "scripts/starter.py",
 )
 
 

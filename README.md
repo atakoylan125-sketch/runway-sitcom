@@ -1,4 +1,4 @@
-# Runway Sitcom Studio
+# Sitcom Studio
 
 **Turn one room and a disagreement into a recurring sitcom.** Created by [Ata Koylan](https://github.com/atakoylan125-sketch).
 
@@ -17,9 +17,9 @@ Choose one installation path. The repository and its downloads follow GitHub acc
 | Assistant | Install | Start |
 | --- | --- | --- |
 | [Claude Code](https://code.claude.com/docs/en/plugin-marketplaces) | Enter `/plugin install sitcom --marketplace atakoylan125-sketch/runway-sitcom` in Claude Code. [Local alternatives](docs/install.md#claude-code) | `/sitcom:runway-sitcom` |
-| [Claude on the web](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | In [Plugins](https://claude.ai/plugins), use **Add → Upload plugin** and choose the [skill ZIP](https://github.com/atakoylan125-sketch/runway-sitcom/releases/latest/download/runway-sitcom.zip). | Ask Claude to use Runway Sitcom Studio. |
+| [Claude on the web](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | In [Plugins](https://claude.ai/plugins), use **Add → Upload plugin** and choose the [skill ZIP](https://github.com/atakoylan125-sketch/runway-sitcom/releases/latest/download/runway-sitcom.zip). | Ask Claude to use Sitcom Studio. |
 | [Codex](https://developers.openai.com/codex/skills/) | From this repository run `python3 skills/runway-sitcom/scripts/install.py codex`. | `$runway-sitcom` |
-| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | From this repository run `python3 skills/runway-sitcom/scripts/install.py gemini`. | Ask for Runway Sitcom Studio. Check `/skills list`. |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | From this repository run `python3 skills/runway-sitcom/scripts/install.py gemini`. | Ask for Sitcom Studio. Check `/skills list`. |
 | Other assistants | [Use the portable skill or paste the writing brief](docs/install.md#other-assistants). | Request a script and a handoff folder. |
 
 [Full setup, one-command installs and updates](docs/install.md) · [Runway account and CLI setup](docs/production.md)
@@ -77,6 +77,14 @@ python3 "$studio" check 01
 
 Open `plans/ep-01.txt` to read the 23-second shooting prompt and `reports/ep-01.json` for the checks. The three `plans/ref-*.txt` files describe the room and cast. These commands create text files and spend zero credits.
 
+## Starter · A familiar opening
+
+Give the audience a second to recognize the building before the first joke. Match a window, awning or doorway to the room inside. Choose the lighting for each episode. Reuse a 3–5 second shot, title and sound cue across the season, or cut straight to the action.
+
+> Use the tailor shop window as our opening. Start across the street, then move in on the green shade above the sewing machine. Keep the same storefront at night. Use my audio cue and let the last beat finish before anyone speaks.
+
+The demo writes a night exterior for the motel. Try `python3 "$studio" starter 01` from the show folder to see both prompts. With a matching local plate, FFmpeg and ffprobe, `starter 01 --preview` makes an opening and `starter 01 --attach` creates a separate finished episode. Both edits run offline. [Starter setup and optional generation](skills/runway-sitcom/references/starter.md)
+
 ## What does filming cost?
 
 An illustrative 720p pilot with two characters, one room and 23 seconds of HappyWan video costs **245 credits (US$2.45)** at the [Runway Dev rates](https://docs.dev.runwayml.com/guides/pricing/) used below. Supplying all three images brings the estimate to **230 credits (US$2.30)**.
@@ -86,7 +94,7 @@ An illustrative 720p pilot with two characters, one room and 23 seconds of Happy
 | Gen-4 Image reference designs | 3 images × 5 | 15 |
 | HappyWan video with image references | 23 seconds × 10 | 230 |
 
-Estimate for one take, before tax, without input video or retries. Model access and prices can change. [Set up Runway and quote your own episode](docs/production.md). Only `render` submits new generations. A credit ceiling applies to one command. The assistant tracks the remaining project budget across commands.
+Estimate for one take, excluding any separately generated opening, before tax, without input video or retries. Model access and prices can change. [Set up Runway and quote your own episode](docs/production.md). Only `render` submits new generations. A credit ceiling applies to one command. The assistant tracks the remaining project budget across commands.
 
 ## For contributors
 

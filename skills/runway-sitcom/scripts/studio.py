@@ -10,6 +10,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 import runway_jobs as jobs
+import starter
 from judges import review
 from scriptbook import (
     ASSETS,
@@ -69,6 +70,7 @@ def check(show, ep):
     for row in errors:
         print(f"  {row['judge']} / {row['check']} — {row['note']}")
     require(not errors, "Revise the episode before quoting or rendering.")
+    starter.episode_plan(show, episode)
     return plan
 
 
@@ -78,8 +80,16 @@ def prepare(show, targets, profile):
         if target.startswith("ep-"):
             plan = check(show, target[3:])
             q = jobs.request(target, show, plan["prompt"], profile, plan)
+        elif target.startswith("opening-"):
+            plan = starter.plan(show, target.removeprefix("opening-"))
+            write(target, plan["prompt"])
+            q = jobs.request(target, show, plan["prompt"], profile, plan)
         else:
-            text = designs(show)[target[4:]]
+            key = target[4:]
+            if key.startswith("exterior-") and "starter" in show:
+                text = starter.plan(show, key.removeprefix("exterior-"))["still"]
+            else:
+                text = designs(show)[key]
             write(target, text)
             q = jobs.request(target, show, text, profile)
         print(
@@ -100,9 +110,16 @@ def main():
     sub.add_parser("check", help="Compile and run all three judges offline").add_argument(
         "episodes", nargs="+"
     )
+    opening = sub.add_parser("starter", help="Plan an opening or cut approved assets offline")
+    opening.add_argument("episode")
+    opening.add_argument("--clean-track", action="store_true",
+                         help="Use a synchronized videos/ep-<id>-dialogue.wav with --attach")
+    operation = opening.add_mutually_exclusive_group()
+    operation.add_argument("--preview", action="store_true", help="Make a local opening MP4")
+    operation.add_argument("--attach", action="store_true", help="Prepend to a clean scene locally")
     for name in ("preview", "quote", "render", "resume"):
         p = sub.add_parser(name)
-        p.add_argument("targets", nargs="+", help="ref-set, ref-<role ID> or ep-<episode ID>")
+        p.add_argument("targets", nargs="+", help="ref-set, ref-<role>, ep-<episode>, ref-exterior-<light> or opening-<light>")
         p.add_argument("--profile", required=name != "preview")
         if name == "render":
             p.add_argument("--max-credits", required=True)
@@ -113,7 +130,7 @@ def main():
     if hasattr(args, "targets"):
         require(len(args.targets) == len(set(args.targets)), "Duplicate target.")
         for t in args.targets:
-            require(re.fullmatch(r"(?:ep|ref)-[a-z0-9][a-z0-9_-]{0,58}", t), f"Invalid target {t}")
+            require(re.fullmatch(r"(?:ep|ref|opening)-[a-z0-9][a-z0-9_-]{0,58}", t), f"Invalid target {t}")
         if args.action == "resume":
             for target in args.targets:
                 jobs.resume(target, args.profile)
@@ -123,6 +140,8 @@ def main():
             "Review the images before filming. Separate the batches.",
         )
     show = load("series.json")
+    if args.action == "starter":
+        return starter.run(show, args.episode, args.preview, args.attach, args.clean_track)
     if args.action == "design":
         for k, text in designs(show).items():
             require(units(text) <= 1000, f"Shorten ref-{k} to 1000 UTF-16 units. Got {units(text)}.")
