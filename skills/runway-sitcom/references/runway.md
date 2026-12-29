@@ -1,6 +1,6 @@
 # Runway CLI operations
 
-Use the [official Runway CLI](https://github.com/runwayml/cli). The offline workflow needs only Python 3.10+ and the skill. Media work uses `runway`, a local Runway Dev profile and `ffprobe` for downloaded outputs. Check availability before charging. If authentication is missing, guide the creator through `runway auth login --profile NAME` in their own terminal. Keys stay in the CLI. Never print tokens, account payloads or signed URLs. Do not copy a project's ledger or references into the skill.
+Use the [official Runway CLI](https://github.com/runwayml/cli). The offline design and script checks need only Python 3.10+ and the skill. Media work uses `runway`, a local Runway Dev profile and `ffprobe` for downloaded outputs. Check availability before charging. If authentication is missing, guide the creator through `runway auth login --profile NAME` in their own terminal. Keys stay in the CLI. Never print tokens, account payloads or signed URLs. Do not copy a project's ledger or references into the skill.
 
 Run from the separate show folder. Set `STUDIO="$SKILL/scripts/studio.py"` and `PROFILE` to the chosen local profile name. Examples assume a shell and the demo IDs. Adapt them. The user can stay in conversation throughout.
 
@@ -9,10 +9,10 @@ Run from the separate show folder. Set `STUDIO="$SKILL/scripts/studio.py"` and `
 ```sh
 python3 "$STUDIO" design
 python3 "$STUDIO" check 01
-python3 "$STUDIO" preview ref-set ref-jo ref-len
+python3 "$STUDIO" preview ref-set ref-jo ref-len --profile "$PROFILE"
 ```
 
-`preview` uses the CLI schema dry-run and sends no generation. Use `preview ep-01` only after the actual references exist. `design` and `check` are fully offline. A show with supplied references can skip paid images entirely. Only quote the missing targets.
+`preview` uses the CLI schema dry-run and sends no generation. The CLI may require a signed-in profile to preview. Use `preview ep-01 --profile "$PROFILE"` only after the actual references exist. `design` and `check` are fully offline. A show with supplied references can skip paid images entirely. Only quote the missing targets.
 
 ## Quote the exact batch
 

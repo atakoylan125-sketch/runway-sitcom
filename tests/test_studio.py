@@ -29,6 +29,14 @@ class Episode(unittest.TestCase):
         plan = compile_episode(self.s, self.e)
         return [r["check"] for r in review(self.s, self.e, plan) if not r["ok"]]
 
+    def test_missing_profile_message_keeps_private_data_out(self):
+        with patch("runway_jobs.subprocess.run") as run:
+            run.return_value.returncode = 1
+            run.return_value.stderr = "No Runway API key found. Private account data"
+            with self.assertRaisesRegex(ValueError, "auth login") as caught:
+                jobs.cli(None, "generate", "text-to-image", "--dry-run")
+            self.assertNotIn("Private account data", str(caught.exception))
+
     def test_pilot_passes(self):
         self.assertFalse(self.problems())
         self.assertEqual(list(designs(self.s)), ["set", "jo", "len"])

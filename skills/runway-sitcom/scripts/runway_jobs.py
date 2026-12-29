@@ -26,6 +26,12 @@ def cli(profile, *args, timeout=120):
         env=dict(os.environ, RUNWAY_NO_UPDATE_CHECK="1"),
     )
     if out.returncode:
+        if "no runway api key found" in out.stderr.lower():
+            raise ValueError(
+                "The Runway CLI needs a local profile even for preview. "
+                "Run runway auth login --profile NAME in your terminal and pass --profile NAME. "
+                "For offline work, use design and check."
+            )
         raise ValueError(
             f"Runway {' '.join(args[:2])} exited {out.returncode}. Check the profile, model, schema and network locally."
         )

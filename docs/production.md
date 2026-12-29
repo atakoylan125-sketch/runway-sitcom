@@ -40,7 +40,7 @@ runway auth login --profile "$profile"
 runway auth status --profile "$profile"
 ```
 
-Review status locally. Keep account details private.
+Review status locally. Keep account details private. The Runway CLI may require a signed-in profile even for a dry run. Only the local design and script checks work without a Runway account.
 
 ## Get a quote
 
@@ -49,14 +49,14 @@ Already have approved files? Copy one image each for the master, Jo and Len into
 For missing images only, review `plans/ref-*.txt` and list the targets to create. These commands preview requests and check current rates without starting a generation.
 
 ```sh
-python3 "$studio" preview ref-set ref-jo ref-len
+python3 "$studio" preview ref-set ref-jo ref-len --profile "$profile"
 python3 "$studio" quote ref-set ref-jo ref-len --profile "$profile"
 ```
 
 A quote prints the model, credit amount and a code tied to this request. Check the amounts against your remaining budget. Use the next step for images only if approved. After you inspect the actual images for identity, layout, scale and orientation, preview and quote the movie.
 
 ```sh
-python3 "$studio" preview ep-01
+python3 "$studio" preview ep-01 --profile "$profile"
 python3 "$studio" quote ep-01 --profile "$profile"
 ```
 
