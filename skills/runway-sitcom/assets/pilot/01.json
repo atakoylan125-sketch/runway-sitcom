@@ -1,0 +1,228 @@
+{
+  "title": "Incognito",
+  "logline": "Len makes a simple request. Jo's flawless customer service gives him away.",
+  "priority": "Keep the cream receiver and the clerk's covering hand legible. Stay with both faces as the lie falls apart.",
+  "direction": "Jo answers in good faith, perfectly professional throughout. Len's panic builds in two small steps. Do not signal the joke early.",
+  "shots": [
+    {
+      "end": 5,
+      "camera": "Locked medium two-shot, eye level, 35mm. Both sides of the counter and the phone are clear.",
+      "beats": [
+        {
+          "id": "base",
+          "action": "The cream receiver rests in its cradle, cord slack."
+        },
+        {
+          "id": "ask",
+          "actor": "len",
+          "action": "leans in, glancing toward the lobby",
+          "line": "If my mother calls, I'm not here."
+        },
+        {
+          "id": "agree",
+          "actor": "jo",
+          "action": "gives a tiny businesslike nod",
+          "line": "Of course."
+        }
+      ]
+    },
+    {
+      "end": 9,
+      "camera": "Same side, tighter waist-up two-shot. Keep the cradle in frame.",
+      "beats": [
+        {
+          "id": "ring",
+          "action": "One sharp ring from the cream phone cuts the silence."
+        },
+        {
+          "id": "flinch",
+          "actor": "len",
+          "action": "jolts, eyes widen as he looks at the phone."
+        },
+        {
+          "id": "lift",
+          "actor": "jo",
+          "action": "grips the receiver with her left hand and lifts it from the cradle."
+        },
+        {
+          "id": "ear",
+          "actor": "jo",
+          "action": "sets it against her left ear, cord hanging loose",
+          "line": "Front desk."
+        }
+      ]
+    },
+    {
+      "end": 14,
+      "camera": "Medium close on Jo, 55mm, Len's shoulder at right. Hold the listening beat.",
+      "beats": [
+        {
+          "id": "deny",
+          "actor": "jo",
+          "action": "keeps the receiver at her left ear and listens for a beat",
+          "line": "No, Mrs. Reed. He's not here."
+        },
+        {
+          "id": "cover",
+          "actor": "jo",
+          "action": "cups her right palm tightly over the mouthpiece, left hand steady."
+        }
+      ]
+    },
+    {
+      "end": 18,
+      "camera": "Profile two-shot, 40mm, both mouths and Jo's right palm visible.",
+      "beats": [
+        {
+          "id": "question",
+          "actor": "jo",
+          "action": "looks right at Len with the mouthpiece still covered",
+          "line": "Did you eat?"
+        },
+        {
+          "id": "answer",
+          "actor": "len",
+          "action": "answers on reflex, without a pause",
+          "line": "I had a sandwich."
+        },
+        {
+          "id": "open",
+          "actor": "jo",
+          "action": "takes her right hand off the mouthpiece and lowers it to the counter."
+        }
+      ]
+    },
+    {
+      "end": 23,
+      "camera": "Return to the opening two-shot. Let the audience find Len without a cut.",
+      "beats": [
+        {
+          "id": "tell",
+          "actor": "jo",
+          "action": "speaks into the uncovered mouthpiece, left ear still on the receiver",
+          "line": "He says he had a sandwich."
+        },
+        {
+          "id": "button",
+          "actor": "len",
+          "action": "freezes halfway through straightening his tie, smile vanishes. Hold his look to Jo for two seconds as laughter rises."
+        }
+      ]
+    }
+  ],
+  "story": {
+    "setup": "ask",
+    "trigger": "ring",
+    "reaction": "flinch",
+    "payoff": "tell",
+    "props": [
+      {
+        "name": "cream receiver",
+        "steps": [
+          "base",
+          "lift",
+          "ear",
+          "deny",
+          "cover",
+          "question",
+          "open",
+          "tell"
+        ],
+        "forbidAfter": [
+          [
+            "ear",
+            "hangs up|back (?:in|on) the cradle|changes hands"
+          ]
+        ]
+      }
+    ]
+  },
+  "cues": [
+    {
+      "event": "ring",
+      "reactions": [
+        {
+          "actor": "len",
+          "mode": "surprise",
+          "at": "flinch",
+          "why": "The very call he fears arrives a second too soon."
+        }
+      ]
+    },
+    {
+      "event": "tell",
+      "reactions": [
+        {
+          "actor": "len",
+          "mode": "caught",
+          "at": "button",
+          "why": "He realizes he supplied the evidence himself."
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "name": "Receiver continuity",
+      "scope": "shots",
+      "ordered": [
+        "in its cradle",
+        "left hand and lifts",
+        "left ear",
+        "right palm tightly over",
+        "still covered",
+        "right hand off",
+        "uncovered mouthpiece"
+      ],
+      "fix": "Restore the cover, question, release and relay in order."
+    },
+    {
+      "name": "Both faces at the reveal",
+      "scope": "last",
+      "all": [
+        "two-shot",
+        "freezes",
+        "two seconds"
+      ],
+      "minSeconds": 4,
+      "fix": "Show the consequence on Len without cutting away."
+    }
+  ],
+  "dialogue": [
+    [
+      "len",
+      "If my mother calls, I'm not here."
+    ],
+    [
+      "jo",
+      "Of course."
+    ],
+    [
+      "jo",
+      "Front desk."
+    ],
+    [
+      "jo",
+      "No, Mrs. Reed. He's not here."
+    ],
+    [
+      "jo",
+      "Did you eat?"
+    ],
+    [
+      "len",
+      "I had a sandwich."
+    ],
+    [
+      "jo",
+      "He says he had a sandwich."
+    ]
+  ],
+  "comedy": {
+    "device": "A service reflex defeats a promise of absolute discretion.",
+    "plant": "ask",
+    "turn": "answer",
+    "button": "button",
+    "echo": "Len answers his mother through the very person meant to keep him hidden."
+  }
+}

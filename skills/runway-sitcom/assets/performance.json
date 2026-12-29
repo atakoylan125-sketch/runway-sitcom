@@ -1,0 +1,62 @@
+{
+  "alarm": {
+    "body": "recoil\\w*|jerk\\w* (?:back\\w*|away|upright)|(?:leap|jump|spring|scrambl|lurch|bolt|dive|duck|scrabbl|cower|trembl|shiver|toppl|shak)\\w*|(?:feet|legs|knees|sneakers) (?:kick|fly|shoot|jerk)\\w*|(?:yank|pull|snatch)\\w* .{0,12}feet|shoulders (?:heave|shoot|jerk)|back (?:hits|slams)|tail lashes|paws (?:grip|claw)\\w*|flinch\\w*|staggers? back|dives?|shrinks? back",
+    "face": "eyes (?:fly |go |snap |open |are )?(?:wide\\w*|huge|enormous|bulg\\w*)|pupils (?:dilate|blow|widen)|mouth (?:falls|flies|hangs) open|frantically scan\\w*|gaze whips",
+    "voice": "shriek\\w*|scream\\w*|squeal\\w*|gasp\\w*|intake of breath|breathless|panting|yelps?|squawk\\w*|whimper\\w*|voice (?:crack|shak|break|trembl)\\w*|ragged breath\\w*"
+  },
+  "flirt": {
+    "body": "puff\\w* (?:out )?(?:his |her )?chest|chest puffs up|straighten\\w*|smooth\\w* (?:his |her )?(?:hair|shirt|collar|fur)|preen\\w*|lean\\w* (?:a fraction |in |a little )?(?:closer|toward\\w*|in)|chin (?:lift|tip)\\w*|flexes|struts?",
+    "face": "wink\\w*|smirk\\w*|holds? (?:her |his |their )?(?:gaze|look)|half[- ]smile|slow blink|meets? (?:her |his )?(?:eyes|look)|grins?|holds? eye contact|meets? their gaze",
+    "voice": "purr\\w*|(?:drops?|deepens?|lowers?|softens?) (?:his |her )?voice|velvet\\w* voice|voice (?:drops|deepens)"
+  },
+  "bashful": {
+    "body": "fidget\\w*|fumble\\w*|(?:fixes|adjusts|tug\\w*) (?:at |on )?(?:his |her )?(?:sleeve|collar|shirt)|rub\\w* .{0,18}(?:neck|hands)|shuffle\\w*|hunch\\w*|hid\\w* (?:his |her )?face|tugs? (?:at )?(?:their |the )?(?:cuff|collar|sleeve)|toes? the floor",
+    "face": "blush\\w*|flush\\w*|(?:looks?|glances?|eyes? dart\\w*) (?:down|away)|(?:averts?|drops?|lowers?) (?:his |her )?(?:eyes|gaze)|breaks? eye contact|sheepish (?:smile|grin)|cheeks? (?:go|turn)\\w* (?:red|pink)",
+    "voice": "stammer\\w*|stutter\\w*|clears? (?:his |her )?throat|nervous (?:laugh|chuckle)\\w*|voice cracks?|trips? over (?:his |her )?words"
+  },
+  "caught": {
+    "body": "freez\\w*|hand (?:falls|drops|stops)|stops? mid[- ]\\w+|covers?|hides?|stiffens?|goes still|draws? back",
+    "face": "smile (?:fades|evaporates|dies|vanishes|drops)|stops? smiling|eyes? (?:drop|dart|flick|narrow)\\w*|avoids? eye contact|mouth (?:shuts|closes)",
+    "voice": "stammer\\w*|swallows?|trails? off|voice (?:catches|fades)|blurts?|chokes? on"
+  },
+  "suspicion": {
+    "body": "tilts? (?:his |her )?head|leans? (?:in|forward)|folds? (?:his |her )?arms|stiffens?",
+    "face": "narrows? (?:his |her )?eyes|eyes (?:narrow|travel|flick)|stares?|squints?|side[- ]eye|raises? (?:one |an )?(?:eye)?brow|gaze (?:locks|shifts)",
+    "voice": "voice (?:drops|hardens)|clipped|through (?:his |her )?teeth"
+  },
+  "reflex": {
+    "body": "whiskers (?:fan|shoot|spring|twitch)\\w*|tail (?:flick|twitch)\\w*|head snaps?|flinch\\w*|jerk\\w*|twitch\\w*",
+    "face": "eyes (?:widen|snap)|pupils (?:dilate|widen)",
+    "voice": "trill\\w*|mrrp|chirp\\w*|mew\\w*|meow\\w*|hiccup\\w*|sneez\\w*|snort\\w*"
+  },
+  "anger": {
+    "body": "clench\\w*|slams?|stomps?|stiffens?|tail (?:lash|whip)\\w*",
+    "face": "glares?|jaw (?:tightens?|sets?)|eyes narrow|nostrils flare",
+    "voice": "snaps?|hiss\\w*|growls?|voice (?:hardens|rises)|gritted teeth"
+  },
+  "joy": {
+    "body": "bounc\\w*|puffs? (?:his |her )?chest|straighten\\w*|pumps? (?:his |her )?fist|tail (?:rises|shoots)",
+    "face": "grin\\w*|beams?|smil\\w*|eyes (?:light up|brighten)|chin (?:lifts|rises)",
+    "voice": "laugh\\w*|cheer\\w*|purr\\w*|squeals?"
+  },
+  "hurt": {
+    "body": "slumps?|shoulders (?:drop|sag)|turns? away|tail (?:drops|sinks)|steps? back",
+    "face": "smile (?:fades|vanishes|dies)|eyes (?:drop|glisten|fill|water)|blinks? (?:hard|back)|lip (?:quivers|trembles)|looks? away",
+    "voice": "voice (?:breaks|catches|fades)|swallows?|trails? off|sighs?|sniffles?"
+  },
+  "care": {
+    "body": "nuzzl\\w*|embrac\\w*|hugs?|snuggl\\w*|strok\\w*|pulls? .{0,18}closer|tucks? .{0,22}(?:in|over)|wraps? .{0,25}around",
+    "face": "eyes soften|soft smile|slow blink|smiles? gently",
+    "voice": "purr\\w*|whispers?|voice softens"
+  },
+  "surprise": {
+    "body": "freezes?|jolts?|flinche?s?|startles?|stops? short|jerks?|recoils?|double take",
+    "face": "eyes (?:widen|fly open)|brows? (?:lift|rise|shoot)|jaw drops?|blinks? twice",
+    "voice": "gasps?|yelps?|chokes?|splutters?|voice cracks?"
+  },
+  "other": {
+    "body": "(?:paw|tail|shoulder|hand|chin|head|knee|finger|arm|foot|leg|whisker)s? (?:\\w+s|\\w+ing)\\b|leans?|turns?|reaches?|stops?|pulls?|grips?|slides?|paces?|nudges?|squeezes?|wheels? back|tilts?|vibrates?|unfolds?|stiffens?|\\b(?:lifts?|extends?|raises?|lowers?|nods?|reaches?|shrugs?|steps?|swings?|snatches?|flips?|spins?|turns?|rotates?|gestures?|withdraws?|straightens?|hands? over|holds? out|holds? up|points? at|slides?|taps?)\\b",
+    "face": "(?:eyes?|gaze|mouth|lips?|jaw|face|pupils?|smile|eyebrows?) (?:\\w+s|\\w+ing)\\b|blinks?|winks?|squints?|glances?|stares?|lights? (?:blink|flash)\\w*|screen flickers?",
+    "voice": "voice \\w+|breath\\w*|stammers?|exhales?|whispers?|laughs?|sighs?|beeps?|buzzes?|whirrs?"
+  }
+}

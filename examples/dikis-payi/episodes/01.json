@@ -1,0 +1,412 @@
+{
+  "title": "İlk Müşteri",
+  "logline": "Erol, veresiye isteyen müşteriye ne yapacağını kızına öğretir. İlk uygulama kendi üstündedir.",
+  "priority": "Give the empty hanger a clear silhouette against Derya's dark dress. Hold Erol's face and both elbows in view for the last two seconds.",
+  "direction": "Everyone means well. Treat the payment question as routine. Keep the jacket on and open throughout. Only the final shot has a laugh, starting after Erol moves both elbows back.",
+  "shots": [
+    {
+      "end": 5,
+      "camera": "Eye-level knee-up three-shot, 35mm. Derya left, Erol centre, Cem right. Hands visible.",
+      "beats": [
+        {
+          "id": "ready",
+          "actor": "derya",
+          "action": "holds one empty, shoulder-wide pale wooden hanger by its steel hook in her right hand, low against the skirt of her navy dress."
+        },
+        {
+          "id": "show",
+          "actor": "erol",
+          "action": "puffs out his chest in the unbuttoned emerald blazer and looks left",
+          "line": "Nasıl olmuş yeni ceketim?"
+        },
+        {
+          "id": "praise",
+          "actor": "derya",
+          "action": "gives him a soft smile",
+          "line": "Çok yakışmış, baba."
+        },
+        {
+          "id": "pride",
+          "actor": "erol",
+          "action": "beams and lifts his chin."
+        },
+        {
+          "id": "assess",
+          "actor": "cem",
+          "action": "glances down at the new blazer."
+        }
+      ]
+    },
+    {
+      "end": 12,
+      "camera": "Same side, medium three-shot to mid-thigh, 45mm. Favour Derya and Erol, with Cem visible on the right.",
+      "beats": [
+        {
+          "id": "credit",
+          "actor": "derya",
+          "action": "tilts her head up to Erol, hanger still low",
+          "line": "Baba, müşteri veresiye isterse ne yapayım?"
+        },
+        {
+          "id": "rule",
+          "actor": "erol",
+          "action": "leans toward her and marks each instruction with a nod",
+          "line": "Hiç tartışma. Askıyı uzat, ceketi al."
+        },
+        {
+          "id": "learn",
+          "actor": "derya",
+          "action": "tightens her right hand on the hook and glances down at the hanger."
+        },
+        {
+          "id": "opening",
+          "actor": "cem",
+          "action": "straightens and smiles at Erol."
+        }
+      ]
+    },
+    {
+      "end": 17,
+      "camera": "Tighter chest-up two-shot from the same side, 55mm. Erol on left, Cem on right.",
+      "beats": [
+        {
+          "id": "bill",
+          "actor": "cem",
+          "action": "tilts his head toward Erol in his best shop manner",
+          "line": "Sizden nasıl alalım, beyefendi?"
+        },
+        {
+          "id": "tab",
+          "actor": "erol",
+          "action": "turns right to Cem and smiles, quick and casual",
+          "line": "Benimkini yaz, oğlum."
+        },
+        {
+          "id": "pass",
+          "actor": "cem",
+          "action": "glances past Erol to Derya, lips pressed together."
+        }
+      ]
+    },
+    {
+      "end": 22,
+      "camera": "Return to the knee-up three-shot, all three faces, both elbows and the hanger visible. No cut or dialogue.",
+      "beats": [
+        {
+          "id": "raise",
+          "actor": "derya",
+          "action": "turns to Erol and lifts the same empty pale wooden hanger by its hook in her right hand from her skirt to chest height, broad side to camera."
+        },
+        {
+          "id": "offer",
+          "actor": "derya",
+          "action": "extends it toward Erol, then holds it level, silhouetted against her navy dress just short of his lapel."
+        },
+        {
+          "id": "see",
+          "actor": "erol",
+          "action": "looks down left at the hanger and freezes. His smile vanishes."
+        },
+        {
+          "id": "yield",
+          "actor": "erol",
+          "action": "draws both elbows back obediently, flaring them out so Derya can take the jacket. The open emerald blazer stays on both shoulders."
+        },
+        {
+          "id": "receipt",
+          "actor": "cem",
+          "action": "breaks into a small grin."
+        },
+        {
+          "id": "hold",
+          "actor": "derya",
+          "action": "glances up at her father and keeps the empty hanger outstretched. Hold all three faces and Erol’s bent elbows in frame for two seconds as the audience laughs once."
+        }
+      ]
+    }
+  ],
+  "story": {
+    "setup": "rule",
+    "trigger": "tab",
+    "reaction": "raise",
+    "payoff": "offer",
+    "props": [
+      {
+        "name": "Derya's empty wooden hanger",
+        "steps": [
+          "ready",
+          "learn",
+          "raise",
+          "offer",
+          "hold"
+        ],
+        "forbidAfter": [
+          [
+            "ready",
+            "left hand|switches hands|drops the hanger"
+          ],
+          [
+            "offer",
+            "lowers the hanger|hands it over|takes the hanger"
+          ]
+        ]
+      },
+      {
+        "name": "Erol's new blazer",
+        "steps": [
+          "show",
+          "assess",
+          "bill",
+          "tab",
+          "yield",
+          "hold"
+        ],
+        "forbidAfter": [
+          [
+            "show",
+            "takes off|removes|buttons up|slips out of"
+          ]
+        ]
+      }
+    ],
+    "flows": [
+      {
+        "name": "Order, request for credit, offer and surrender",
+        "steps": [
+          "credit",
+          "rule",
+          "bill",
+          "tab",
+          "raise",
+          "offer",
+          "see",
+          "yield",
+          "hold"
+        ],
+        "forbid": [
+          {
+            "before": "tab",
+            "pattern": "lifts the same empty|extends it toward|elbows back",
+            "fix": "Wait until Erol asks for credit to reveal the consequence."
+          }
+        ]
+      }
+    ]
+  },
+  "cues": [
+    {
+      "event": "show",
+      "reactions": [
+        {
+          "actor": "derya",
+          "mode": "care",
+          "at": "praise",
+          "why": "She truly admires her father's handiwork."
+        },
+        {
+          "actor": "cem",
+          "mode": "other",
+          "at": "assess",
+          "why": "He sees a sale to put through."
+        }
+      ]
+    },
+    {
+      "event": "praise",
+      "reactions": [
+        {
+          "actor": "erol",
+          "mode": "joy",
+          "at": "pride",
+          "why": "His daughter is the toughest critic in the family."
+        }
+      ]
+    },
+    {
+      "event": "credit",
+      "reactions": [
+        {
+          "actor": "erol",
+          "mode": "other",
+          "at": "rule",
+          "why": "He likes to demonstrate how easy it is to be firm."
+        }
+      ]
+    },
+    {
+      "event": "rule",
+      "reactions": [
+        {
+          "actor": "derya",
+          "mode": "other",
+          "at": "learn",
+          "why": "She checks that the tool for the job is in her hand."
+        },
+        {
+          "actor": "cem",
+          "mode": "joy",
+          "at": "opening",
+          "why": "He finally has the authority to collect from family."
+        }
+      ]
+    },
+    {
+      "event": "bill",
+      "reactions": [
+        {
+          "actor": "erol",
+          "mode": "other",
+          "at": "tab",
+          "why": "He assumes he still has a family tab."
+        }
+      ]
+    },
+    {
+      "event": "tab",
+      "reactions": [
+        {
+          "actor": "cem",
+          "mode": "other",
+          "at": "pass",
+          "why": "Derya has just been told what to do."
+        },
+        {
+          "actor": "derya",
+          "mode": "other",
+          "at": "raise",
+          "why": "She follows her father's instruction to avoid an argument."
+        }
+      ]
+    },
+    {
+      "event": "offer",
+      "reactions": [
+        {
+          "actor": "erol",
+          "mode": "caught",
+          "at": "see",
+          "intense": true,
+          "why": "He recognizes the very signal he taught her."
+        }
+      ]
+    },
+    {
+      "event": "yield",
+      "reactions": [
+        {
+          "actor": "cem",
+          "mode": "joy",
+          "at": "receipt",
+          "why": "He has finally kept a family purchase off the unpaid tab."
+        },
+        {
+          "actor": "derya",
+          "mode": "other",
+          "at": "hold",
+          "why": "She still needs to receive the jacket."
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "name": "One billable garment",
+      "scope": "first",
+      "all": [
+        "unbuttoned emerald blazer",
+        "empty, shoulder-wide pale wooden hanger",
+        "right hand",
+        "skirt of her navy dress"
+      ],
+      "minSeconds": 4,
+      "fix": "Establish the open blazer and the empty hanger low in Derya's right hand."
+    },
+    {
+      "name": "Wait for credit",
+      "scope": "shots",
+      "ordered": [
+        "hanger still low",
+        "marks each instruction with a nod",
+        "right hand on the hook",
+        "tilts his head toward Erol",
+        "turns right to Cem and smiles",
+        "lifts the same empty",
+        "extends it toward Erol",
+        "both elbows back obediently"
+      ],
+      "fix": "Show the instruction and the credit request before applying the rule."
+    },
+    {
+      "name": "Pantomime in the master",
+      "scope": "last",
+      "minSeconds": 5,
+      "all": [
+        "three-shot",
+        "empty pale wooden hanger",
+        "right hand",
+        "chest height",
+        "navy dress",
+        "both elbows back",
+        "emerald blazer stays on both shoulders",
+        "two seconds"
+      ],
+      "none": [
+        "says,",
+        "cut away"
+      ],
+      "ordered": [
+        "extends it toward",
+        "looks down left",
+        "draws both elbows back",
+        "audience laughs once"
+      ],
+      "fix": "Hold the offered hanger and the automatic surrender in one silent three-shot before the single laugh."
+    },
+    {
+      "name": "Credit request before handoff",
+      "scope": "all",
+      "ordered": [
+        "Askıyı uzat, ceketi al",
+        "Sizden nasıl alalım, beyefendi",
+        "Benimkini yaz, oğlum",
+        "lifts the same empty",
+        "extends it toward Erol",
+        "draws both elbows back"
+      ],
+      "fix": "Keep the lesson, collection, credit request and its visual consequence in that order."
+    }
+  ],
+  "dialogue": [
+    [
+      "erol",
+      "Nasıl olmuş yeni ceketim?"
+    ],
+    [
+      "derya",
+      "Çok yakışmış, baba."
+    ],
+    [
+      "derya",
+      "Baba, müşteri veresiye isterse ne yapayım?"
+    ],
+    [
+      "erol",
+      "Hiç tartışma. Askıyı uzat, ceketi al."
+    ],
+    [
+      "cem",
+      "Sizden nasıl alalım, beyefendi?"
+    ],
+    [
+      "erol",
+      "Benimkini yaz, oğlum."
+    ]
+  ],
+  "comedy": {
+    "device": "A shop owner teaches a debt collection rule that his two adult children immediately apply to him.",
+    "plant": "rule",
+    "turn": "tab",
+    "button": "yield",
+    "echo": "The hanger starts as Erol's authority and ends as a silent demand that he surrender his own new jacket."
+  }
+}

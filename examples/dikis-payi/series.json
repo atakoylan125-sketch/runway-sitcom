@@ -1,0 +1,50 @@
+{
+  "title": "Dikiş Payı",
+  "premise": "At a family tailor shop in present-day Istanbul, Erol brings in the customers, his daughter Derya does the fittings and his son Cem collects the money. Erol expects a personal exemption from every rule he makes to protect their shared income.",
+  "language": "Turkish",
+  "ratio": "1280:720",
+  "comedy": "us90s",
+  "look": "Live-action 1990s American multi-camera sitcom rhythm. Warm, clear studio fill, natural skin, soft fabric texture and distinct silhouettes.",
+  "sound": "Clean close Turkish dialogue in lip sync. Faint street air. One short studio audience laugh on the final silent reaction only. No music.",
+  "set": {
+    "room": "Small Istanbul tailor shop. A waist-high rectangular oak cutting table runs parallel to the back wall, behind a clear two-metre-deep fitting lane.",
+    "anchors": [
+      "A fixed rack of indigo fabric bolts at screen left",
+      "A large brass wall clock high on the back wall at screen right",
+      "One lit green work lamp clamped to the right end of the cutting table"
+    ],
+    "axis": "Face the cutting table from the storefront. Stay on the storefront side of the line of actors. Leave the fitting lane open."
+  },
+  "cast": [
+    {
+      "id": "derya",
+      "name": "Derya",
+      "look": "Short woman aged 34, dark pixie cut, square black glasses, navy cotton work dress, dark flat shoes.",
+      "voice": "Low alto, clipped questions with a soft finish.",
+      "want": "She wants a rule she can actually use during fittings. She answers with her hands whenever she can.",
+      "mark": "Screen left, half an arm's length from Erol, looking up right."
+    },
+    {
+      "id": "erol",
+      "name": "Erol",
+      "look": "Broad man aged 61, medium height, brushed-back silver hair, prominent black eyebrows. Unbuttoned emerald wool blazer over an ivory shirt, charcoal trousers and tan loafers.",
+      "voice": "Warm baritone, expansive instructions and brisk asides.",
+      "want": "He wants the first compliment and the last word. His chest leads when he gives advice.",
+      "mark": "Centre, facing mostly front, looking down left to Derya or up right to Cem."
+    },
+    {
+      "id": "cem",
+      "name": "Cem",
+      "look": "Tall slim man aged 29, tight brown curls, copper jersey polo tucked into black jeans, white trainers.",
+      "voice": "Light tenor. One fluid, impeccably courteous sales cadence.",
+      "want": "He wants his first full-price family sale. He inclines his head to make payment feel inevitable.",
+      "mark": "Screen right next to Erol, looking slightly down left at him. All three can see and hear one another."
+    }
+  ],
+  "forbid": [
+    "second hanger",
+    "red blazer",
+    "reverse angle",
+    "laugh track throughout"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Night Rates",
+  "premise": "At a cheap airport hotel, a desk clerk who remembers everything tries to help guests who desperately want to be forgotten.",
+  "language": "American English",
+  "ratio": "1280:720",
+  "comedy": "us90s",
+  "look": "1996 multi-camera broadcast comedy, warm practical brass lamps, soft fill, readable eyes, gentle print grain and real cloth.",
+  "sound": "Quiet lobby air and a dry desk phone bell. A small studio audience laughs only after the last word. No music.",
+  "set": {
+    "room": "A budget airport motel lobby at night. One waist-high walnut reception counter runs across the frame, with a narrow guest return on screen right.",
+    "anchors": [
+      "A brass mail grid high on the back wall at left",
+      "a single cream corded phone on the counter at left, coiled cord facing the clerk",
+      "one tall blue suitcase on the guest side at right"
+    ],
+    "axis": "Master from the guest side toward the mail grid. Keep all coverage on the lobby side of the counter line. Clear aisle to the right."
+  },
+  "cast": [
+    {
+      "id": "jo",
+      "name": "Jo",
+      "look": "Short older woman, blunt silver bob, burgundy blazer, small brass badge, reading glasses on a black cord.",
+      "voice": "Warm low alto, precise New Jersey vowels, unhurried service cadence.",
+      "want": "She wants to be the most helpful person in the room. Her fingers keep working while she thinks.",
+      "mark": "Behind the counter at left, looks right and slightly up at Len."
+    },
+    {
+      "id": "len",
+      "name": "Len",
+      "look": "Tall wiry man of forty with a dark mustache, baggy tan suit and crooked blue tie.",
+      "voice": "Quick, thin tenor, a grown man who still answers to his mother.",
+      "want": "He needs one night of independence. Straightens his tie whenever he lies.",
+      "mark": "Guest side at the right return by his suitcase, looks down left at Jo."
+    }
+  ],
+  "forbid": [
+    "cordless phone",
+    "smartphone",
+    "second counter"
+  ]
+}
