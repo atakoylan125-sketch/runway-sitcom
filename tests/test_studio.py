@@ -33,8 +33,8 @@ class Episode(unittest.TestCase):
         self.assertFalse(self.problems())
         self.assertEqual(list(designs(self.s)), ["set", "jo", "len"])
 
-    def test_turkish_pilot(self):
-        folder = ROOT / "examples/dikis-payi"
+    def test_tailor_pilot(self):
+        folder = ROOT / "examples/seam-allowance"
         self.s = load(folder / "series.json")
         self.e = load(folder / "episodes/01.json")
         self.assertFalse(self.problems())
@@ -47,15 +47,15 @@ class Episode(unittest.TestCase):
 
     def test_new_cast_and_setting(self):
         self.s["comedy"] = "original"
-        self.s["language"] = "Turkish"
+        self.s["language"] = "Irish English"
         self.s["ratio"] = "720:1280"
         self.s["set"]["room"] = "A lost luggage counter."
-        self.s["cast"][0]["name"] = "Çağrı"
+        self.s["cast"][0]["name"] = "Renée"
         self.s["cast"].append(
             dict(id="guest", name="Caller", voice="Quiet", want="Knows", mark="Phone", offscreen=True)
         )
         p = compile_episode(self.s, self.e)
-        self.assertIn("Çağrı says", p["prompt"])
+        self.assertIn("Renée says", p["prompt"])
         self.assertIn("Portrait 9:16", p["prompt"])
         self.assertIn("lost luggage", p["prompt"])
         self.assertNotIn("1990s American", p["prompt"])

@@ -1,0 +1,16 @@
+{
+  "name": "ata-koylan",
+  "owner": {
+    "name": "Ata Koylan"
+  },
+  "plugins": [
+    {
+      "name": "sitcom",
+      "source": "./",
+      "description": "Runway Sitcom Studio. Build a cast, design a set and direct a comedy pilot."
+    }
+  ],
+  "metadata": {
+    "description": "Tools for original sitcoms and video production by Ata Koylan."
+  }
+}

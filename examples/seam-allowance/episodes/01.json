@@ -1,90 +1,90 @@
 {
-  "title": "İlk Müşteri",
-  "logline": "Erol, veresiye isteyen müşteriye ne yapacağını kızına öğretir. İlk uygulama kendi üstündedir.",
-  "priority": "Give the empty hanger a clear silhouette against Derya's dark dress. Hold Erol's face and both elbows in view for the last two seconds.",
-  "direction": "Everyone means well. Treat the payment question as routine. Keep the jacket on and open throughout. Only the final shot has a laugh, starting after Erol moves both elbows back.",
+  "title": "First Customer",
+  "logline": "Frank shows his daughter how to deal with customers who ask for credit. She gets to practice immediately.",
+  "priority": "Give the empty hanger a clear silhouette against Dana's dark dress. Hold Frank's face and both elbows in view for the last two seconds.",
+  "direction": "Everyone means well. Treat the payment question as routine. Keep the jacket on and open throughout. Only the final shot has a laugh, starting after Frank moves both elbows back.",
   "shots": [
     {
       "end": 5,
-      "camera": "Eye-level knee-up three-shot, 35mm. Derya left, Erol centre, Cem right. Hands visible.",
+      "camera": "Eye-level knee-up three-shot, 35mm. Dana left, Frank centre, Max right. Hands visible.",
       "beats": [
         {
           "id": "ready",
-          "actor": "derya",
+          "actor": "dana",
           "action": "holds one empty, shoulder-wide pale wooden hanger by its steel hook in her right hand, low against the skirt of her navy dress."
         },
         {
           "id": "show",
-          "actor": "erol",
+          "actor": "frank",
           "action": "puffs out his chest in the unbuttoned emerald blazer and looks left",
-          "line": "Nasıl olmuş yeni ceketim?"
+          "line": "How do I look?"
         },
         {
           "id": "praise",
-          "actor": "derya",
+          "actor": "dana",
           "action": "gives him a soft smile",
-          "line": "Çok yakışmış, baba."
+          "line": "Sharp, Dad."
         },
         {
           "id": "pride",
-          "actor": "erol",
+          "actor": "frank",
           "action": "beams and lifts his chin."
         },
         {
           "id": "assess",
-          "actor": "cem",
+          "actor": "max",
           "action": "glances down at the new blazer."
         }
       ]
     },
     {
       "end": 12,
-      "camera": "Same side, medium three-shot to mid-thigh, 45mm. Favour Derya and Erol, with Cem visible on the right.",
+      "camera": "Same side, medium three-shot to mid-thigh, 45mm. Favour Dana and Frank, with Max visible on the right.",
       "beats": [
         {
           "id": "credit",
-          "actor": "derya",
-          "action": "tilts her head up to Erol, hanger still low",
-          "line": "Baba, müşteri veresiye isterse ne yapayım?"
+          "actor": "dana",
+          "action": "tilts her head up to Frank, hanger still low",
+          "line": "Dad, what if somebody asks for credit?"
         },
         {
           "id": "rule",
-          "actor": "erol",
+          "actor": "frank",
           "action": "leans toward her and marks each instruction with a nod",
-          "line": "Hiç tartışma. Askıyı uzat, ceketi al."
+          "line": "Don't argue. Hold out the hanger. Take the jacket."
         },
         {
           "id": "learn",
-          "actor": "derya",
+          "actor": "dana",
           "action": "tightens her right hand on the hook and glances down at the hanger."
         },
         {
           "id": "opening",
-          "actor": "cem",
-          "action": "straightens and smiles at Erol."
+          "actor": "max",
+          "action": "straightens and smiles at Frank."
         }
       ]
     },
     {
       "end": 17,
-      "camera": "Tighter chest-up two-shot from the same side, 55mm. Erol on left, Cem on right.",
+      "camera": "Tighter chest-up two-shot from the same side, 55mm. Frank on left, Max on right.",
       "beats": [
         {
           "id": "bill",
-          "actor": "cem",
-          "action": "tilts his head toward Erol in his best shop manner",
-          "line": "Sizden nasıl alalım, beyefendi?"
+          "actor": "max",
+          "action": "tilts his head toward Frank in his best shop manner",
+          "line": "How will you be paying, sir?"
         },
         {
           "id": "tab",
-          "actor": "erol",
-          "action": "turns right to Cem and smiles, quick and casual",
-          "line": "Benimkini yaz, oğlum."
+          "actor": "frank",
+          "action": "turns right to Max and smiles, quick and casual",
+          "line": "Put it on my tab, son."
         },
         {
           "id": "pass",
-          "actor": "cem",
-          "action": "glances past Erol to Derya, lips pressed together."
+          "actor": "max",
+          "action": "glances past Frank to Dana, lips pressed together."
         }
       ]
     },
@@ -94,33 +94,33 @@
       "beats": [
         {
           "id": "raise",
-          "actor": "derya",
-          "action": "turns to Erol and lifts the same empty pale wooden hanger by its hook in her right hand from her skirt to chest height, broad side to camera."
+          "actor": "dana",
+          "action": "turns to Frank and lifts the same empty pale wooden hanger by its hook in her right hand from her skirt to chest height, broad side to camera."
         },
         {
           "id": "offer",
-          "actor": "derya",
-          "action": "extends it toward Erol, then holds it level, silhouetted against her navy dress just short of his lapel."
+          "actor": "dana",
+          "action": "extends it toward Frank, then holds it level, silhouetted against her navy dress just short of his lapel."
         },
         {
           "id": "see",
-          "actor": "erol",
+          "actor": "frank",
           "action": "looks down left at the hanger and freezes. His smile vanishes."
         },
         {
           "id": "yield",
-          "actor": "erol",
-          "action": "draws both elbows back obediently, flaring them out so Derya can take the jacket. The open emerald blazer stays on both shoulders."
+          "actor": "frank",
+          "action": "draws both elbows back obediently, flaring them out so Dana can take the jacket. The open emerald blazer stays on both shoulders."
         },
         {
           "id": "receipt",
-          "actor": "cem",
+          "actor": "max",
           "action": "breaks into a small grin."
         },
         {
           "id": "hold",
-          "actor": "derya",
-          "action": "glances up at her father and keeps the empty hanger outstretched. Hold all three faces and Erol’s bent elbows in frame for two seconds as the audience laughs once."
+          "actor": "dana",
+          "action": "glances up at her father and keeps the empty hanger outstretched. Hold all three faces and Frank’s bent elbows in frame for two seconds as the audience laughs once."
         }
       ]
     }
@@ -132,7 +132,7 @@
     "payoff": "offer",
     "props": [
       {
-        "name": "Derya's empty wooden hanger",
+        "name": "Dana's empty wooden hanger",
         "steps": [
           "ready",
           "learn",
@@ -152,7 +152,7 @@
         ]
       },
       {
-        "name": "Erol's new blazer",
+        "name": "Frank's new blazer",
         "steps": [
           "show",
           "assess",
@@ -187,7 +187,7 @@
           {
             "before": "tab",
             "pattern": "lifts the same empty|extends it toward|elbows back",
-            "fix": "Wait until Erol asks for credit to reveal the consequence."
+            "fix": "Wait until Frank asks for credit to reveal the consequence."
           }
         ]
       }
@@ -198,13 +198,13 @@
       "event": "show",
       "reactions": [
         {
-          "actor": "derya",
+          "actor": "dana",
           "mode": "care",
           "at": "praise",
           "why": "She truly admires her father's handiwork."
         },
         {
-          "actor": "cem",
+          "actor": "max",
           "mode": "other",
           "at": "assess",
           "why": "He sees a sale to put through."
@@ -215,7 +215,7 @@
       "event": "praise",
       "reactions": [
         {
-          "actor": "erol",
+          "actor": "frank",
           "mode": "joy",
           "at": "pride",
           "why": "His daughter is the toughest critic in the family."
@@ -226,7 +226,7 @@
       "event": "credit",
       "reactions": [
         {
-          "actor": "erol",
+          "actor": "frank",
           "mode": "other",
           "at": "rule",
           "why": "He likes to demonstrate how easy it is to be firm."
@@ -237,13 +237,13 @@
       "event": "rule",
       "reactions": [
         {
-          "actor": "derya",
+          "actor": "dana",
           "mode": "other",
           "at": "learn",
           "why": "She checks that the tool for the job is in her hand."
         },
         {
-          "actor": "cem",
+          "actor": "max",
           "mode": "joy",
           "at": "opening",
           "why": "He finally has the authority to collect from family."
@@ -254,7 +254,7 @@
       "event": "bill",
       "reactions": [
         {
-          "actor": "erol",
+          "actor": "frank",
           "mode": "other",
           "at": "tab",
           "why": "He assumes he still has a family tab."
@@ -265,13 +265,13 @@
       "event": "tab",
       "reactions": [
         {
-          "actor": "cem",
+          "actor": "max",
           "mode": "other",
           "at": "pass",
-          "why": "Derya has just been told what to do."
+          "why": "Dana has just been told what to do."
         },
         {
-          "actor": "derya",
+          "actor": "dana",
           "mode": "other",
           "at": "raise",
           "why": "She follows her father's instruction to avoid an argument."
@@ -282,7 +282,7 @@
       "event": "offer",
       "reactions": [
         {
-          "actor": "erol",
+          "actor": "frank",
           "mode": "caught",
           "at": "see",
           "intense": true,
@@ -294,13 +294,13 @@
       "event": "yield",
       "reactions": [
         {
-          "actor": "cem",
+          "actor": "max",
           "mode": "joy",
           "at": "receipt",
           "why": "He has finally kept a family purchase off the unpaid tab."
         },
         {
-          "actor": "derya",
+          "actor": "dana",
           "mode": "other",
           "at": "hold",
           "why": "She still needs to receive the jacket."
@@ -319,7 +319,7 @@
         "skirt of her navy dress"
       ],
       "minSeconds": 4,
-      "fix": "Establish the open blazer and the empty hanger low in Derya's right hand."
+      "fix": "Establish the open blazer and the empty hanger low in Dana's right hand."
     },
     {
       "name": "Wait for credit",
@@ -328,10 +328,10 @@
         "hanger still low",
         "marks each instruction with a nod",
         "right hand on the hook",
-        "tilts his head toward Erol",
-        "turns right to Cem and smiles",
+        "tilts his head toward Frank",
+        "turns right to Max and smiles",
         "lifts the same empty",
-        "extends it toward Erol",
+        "extends it toward Frank",
         "both elbows back obediently"
       ],
       "fix": "Show the instruction and the credit request before applying the rule."
@@ -366,11 +366,11 @@
       "name": "Credit request before handoff",
       "scope": "all",
       "ordered": [
-        "Askıyı uzat, ceketi al",
-        "Sizden nasıl alalım, beyefendi",
-        "Benimkini yaz, oğlum",
+        "Hold out the hanger. Take the jacket",
+        "How will you be paying, sir",
+        "Put it on my tab, son",
         "lifts the same empty",
-        "extends it toward Erol",
+        "extends it toward Frank",
         "draws both elbows back"
       ],
       "fix": "Keep the lesson, collection, credit request and its visual consequence in that order."
@@ -378,28 +378,28 @@
   ],
   "dialogue": [
     [
-      "erol",
-      "Nasıl olmuş yeni ceketim?"
+      "frank",
+      "How do I look?"
     ],
     [
-      "derya",
-      "Çok yakışmış, baba."
+      "dana",
+      "Sharp, Dad."
     ],
     [
-      "derya",
-      "Baba, müşteri veresiye isterse ne yapayım?"
+      "dana",
+      "Dad, what if somebody asks for credit?"
     ],
     [
-      "erol",
-      "Hiç tartışma. Askıyı uzat, ceketi al."
+      "frank",
+      "Don't argue. Hold out the hanger. Take the jacket."
     ],
     [
-      "cem",
-      "Sizden nasıl alalım, beyefendi?"
+      "max",
+      "How will you be paying, sir?"
     ],
     [
-      "erol",
-      "Benimkini yaz, oğlum."
+      "frank",
+      "Put it on my tab, son."
     ]
   ],
   "comedy": {
@@ -407,6 +407,6 @@
     "plant": "rule",
     "turn": "tab",
     "button": "yield",
-    "echo": "The hanger starts as Erol's authority and ends as a silent demand that he surrender his own new jacket."
+    "echo": "The hanger starts as Frank's authority and ends as a silent demand that he surrender his own new jacket."
   }
 }

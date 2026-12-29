@@ -60,7 +60,7 @@ For a 24-second pilot, try 0–5 seconds for a clear want, 5–10 for the compli
 
 Use a wide master that proves the spatial joke, medium pairs that show social pressure, a tighter shot for a tell and a return to the witness. Keep practical blocking. Use straight cuts and readable expressions. A camera move needs comic purpose.
 
-If the setting is actually in the 1990s, check what information can travel by answering machine, folded note, landline, pager or physical key. Choose one useful constraint. Avoid an inventory of nostalgic props, catchphrases, recognizable scenes and references that do the writing for you. A present-day story may use the same cadence. For Turkish dialogue, rewrite the mechanism in idiomatic Turkish, including politeness and forms of address. Preserve the social relationship. A literal translation may lose the laugh.
+If the setting is actually in the 1990s, check what information can travel by answering machine, folded note, landline, pager or physical key. Choose one useful constraint. Avoid an inventory of nostalgic props, catchphrases, recognizable scenes and references that do the writing for you. A present-day story may use the same cadence. For dialogue in another language, adapt the joke to local idioms, politeness and forms of address. Preserve the social relationship. A literal translation may lose the laugh.
 
 ## Punch-up before approval
 

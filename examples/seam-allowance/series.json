@@ -1,13 +1,13 @@
 {
-  "title": "Dikiş Payı",
-  "premise": "At a family tailor shop in present-day Istanbul, Erol brings in the customers, his daughter Derya does the fittings and his son Cem collects the money. Erol expects a personal exemption from every rule he makes to protect their shared income.",
-  "language": "Turkish",
+  "title": "Seam Allowance",
+  "premise": "In a family tailor shop in Queens, Frank brings in customers, his daughter Dana does fittings and his son Max collects payment. Frank expects a personal exemption from every rule he makes to protect the family business.",
+  "language": "American English",
   "ratio": "1280:720",
   "comedy": "us90s",
   "look": "Live-action 1990s American multi-camera sitcom rhythm. Warm, clear studio fill, natural skin, soft fabric texture and distinct silhouettes.",
-  "sound": "Clean close Turkish dialogue in lip sync. Faint street air. One short studio audience laugh on the final silent reaction only. No music.",
+  "sound": "Clean close American English dialogue in lip sync. Faint street air. One short studio audience laugh on the final silent reaction only. No music.",
   "set": {
-    "room": "Small Istanbul tailor shop. A waist-high rectangular oak cutting table runs parallel to the back wall, behind a clear two-metre-deep fitting lane.",
+    "room": "A small tailor shop in Queens. A waist-high rectangular oak cutting table runs parallel to the back wall, behind a clear two-metre-deep fitting lane.",
     "anchors": [
       "A fixed rack of indigo fabric bolts at screen left",
       "A large brass wall clock high on the back wall at screen right",
@@ -17,28 +17,28 @@
   },
   "cast": [
     {
-      "id": "derya",
-      "name": "Derya",
+      "id": "dana",
+      "name": "Dana",
       "look": "Short woman aged 34, dark pixie cut, square black glasses, navy cotton work dress, dark flat shoes.",
       "voice": "Low alto, clipped questions with a soft finish.",
       "want": "She wants a rule she can actually use during fittings. She answers with her hands whenever she can.",
-      "mark": "Screen left, half an arm's length from Erol, looking up right."
+      "mark": "Screen left, half an arm's length from Frank, looking up right."
     },
     {
-      "id": "erol",
-      "name": "Erol",
+      "id": "frank",
+      "name": "Frank",
       "look": "Broad man aged 61, medium height, brushed-back silver hair, prominent black eyebrows. Unbuttoned emerald wool blazer over an ivory shirt, charcoal trousers and tan loafers.",
       "voice": "Warm baritone, expansive instructions and brisk asides.",
       "want": "He wants the first compliment and the last word. His chest leads when he gives advice.",
-      "mark": "Centre, facing mostly front, looking down left to Derya or up right to Cem."
+      "mark": "Centre, facing mostly front, looking down left to Dana or up right to Max."
     },
     {
-      "id": "cem",
-      "name": "Cem",
+      "id": "max",
+      "name": "Max",
       "look": "Tall slim man aged 29, tight brown curls, copper jersey polo tucked into black jeans, white trainers.",
       "voice": "Light tenor. One fluid, impeccably courteous sales cadence.",
       "want": "He wants his first full-price family sale. He inclines his head to make payment feel inevitable.",
-      "mark": "Screen right next to Erol, looking slightly down left at him. All three can see and hear one another."
+      "mark": "Screen right next to Frank, looking slightly down left at him. All three can see and hear one another."
     }
   ],
   "forbid": [

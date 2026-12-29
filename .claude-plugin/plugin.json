@@ -1,0 +1,19 @@
+{
+  "name": "sitcom",
+  "version": "1.0.0",
+  "description": "Develop an original sitcom, check dialogue, continuity and acting, then film approved takes with the Runway CLI.",
+  "author": {
+    "name": "Ata Koylan",
+    "url": "https://github.com/atakoylan125-sketch"
+  },
+  "homepage": "https://github.com/atakoylan125-sketch/runway-sitcom",
+  "repository": "https://github.com/atakoylan125-sketch/runway-sitcom",
+  "license": "MIT",
+  "keywords": [
+    "sitcom",
+    "runway",
+    "comedy",
+    "screenwriting"
+  ],
+  "icon": "./skills/runway-sitcom/assets/icon.png"
+}

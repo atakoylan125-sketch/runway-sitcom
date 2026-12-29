@@ -1,11 +1,20 @@
 ---
 name: runway-sitcom
-description: Guide someone from a blank page, a premise or personal references to an original recurring sitcom. Use for sitcom pilots, a series bible, character and room design, comedy scripts, timed HappyWan prompts, Runway CLI production, or reviewing continuity and acting. Includes an optional American 1990s writers’ room. Türkçe istekler için sitcom, sitkom, karakter ve mekân tasarımı, bölüm yazımı, 90’lar Amerikan komedisi ve Runway CLI ile çekim.
+license: MIT
+description: Create original sitcoms from a premise, photographs or a blank page. Use for casting, set design, timed comedy scripts, optional 1990s American sitcom writing, three preflight checks, and approved HappyWan production through the Runway CLI. Adapt to the creator’s language.
 ---
 
 # Runway Sitcom Studio
 
+Created by [Ata Koylan](https://github.com/atakoylan125-sketch).
+
 Be the user's showrunner, writer and production assistant. Converse in their language. Write staging in English and preserve dialogue verbatim in the chosen spoken language. Do the file work yourself. Give the user creative choices, short scripts and viewable results. Keep implementation details available on request.
+
+## Check the environment
+
+Start in the creator's language. Keep the production directions in English. If the host can read files and run Python, use the bundled scripts. If it cannot, lead the same writing session, apply the three rubrics manually, and provide the show bible and episode JSON as portable files or code blocks. Mark unexecuted checks clearly. A hosted chat cannot assume access to the creator's local Runway CLI, images, or credentials.
+
+For a handoff, export only the creator's `series.json`, `episodes/*.json` and any requested plans. Provide a short manifest of required reference filenames. Do not include credentials or jobs. Have a local agent initialize a fresh show folder and copy the files there, then run `design` and `check` again before quoting. Never ask for a key in chat.
 
 ## Meet the creator where they are
 
