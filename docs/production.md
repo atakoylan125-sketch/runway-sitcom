@@ -4,10 +4,10 @@ This guide follows the hotel example. Use a terminal on the machine that holds y
 
 ## Check the project
 
-From the repository root set the script path once and keep this shell open. For the portable ZIP, run the same steps from the extracted `runway-sitcom` directory with `studio="$PWD/scripts/studio.py"`.
+From the repository root set the script path once and keep this shell open. For the portable ZIP, run the same steps from the extracted `sitcom-studio` directory with `studio="$PWD/scripts/studio.py"`.
 
 ```sh
-studio="$PWD/skills/runway-sitcom/scripts/studio.py"
+studio="$PWD/skills/sitcom-studio/scripts/studio.py"
 python3 "$studio" init ../night-rates --demo
 cd ../night-rates
 python3 "$studio" design
@@ -16,7 +16,7 @@ python3 "$studio" check 01
 
 For an existing show, skip `init` and enter the show directory. For a handoff from a hosted chat, omit `--demo`, then replace the blank `series.json` and add `episodes/01.json` from the chat before running `design` and `check`.
 
-Read the timed script in `plans/ep-01.txt` and the evidence in `reports/ep-01.json`. Review the draft for meaning, timing and physical continuity. These steps work offline. The scripts leave your creative decisions in [plain JSON](../skills/runway-sitcom/references/format.md).
+Read the timed script in `plans/ep-01.txt` and the evidence in `reports/ep-01.json`. Review the draft for meaning, timing and physical continuity. These steps work offline. The scripts leave your creative decisions in [plain JSON](../skills/sitcom-studio/references/format.md).
 
 ## Connect Runway
 
@@ -90,4 +90,4 @@ Check `refs/` for designs and `videos/ep-01.mp4` for the episode. Review playbac
 | Reserved target without a task ID | Reconcile the project task list before doing anything billable. Keep the reservation. |
 | Terminal failure | Review [task failure codes](https://docs.dev.runwayml.com/errors/task-failures/). A retake requires a fresh ID and approval. |
 
-Keep personal material in the separate show folder. [More on recovery and privacy](../skills/runway-sitcom/references/runway.md)
+Keep personal material in the separate show folder. [More on recovery and privacy](../skills/sitcom-studio/references/runway.md)

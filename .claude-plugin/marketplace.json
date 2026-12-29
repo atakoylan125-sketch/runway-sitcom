@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "sitcom",
+      "name": "sitcom-studio",
       "source": "./",
       "description": "Sitcom Studio. Build a cast, design a set and direct a comedy pilot."
     }

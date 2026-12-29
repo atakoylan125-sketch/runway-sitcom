@@ -7,7 +7,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "skills/runway-sitcom/scripts"))
+sys.path.insert(0, str(ROOT / "skills/sitcom-studio/scripts"))
 from install import NAME, files
 
 

@@ -1,5 +1,5 @@
 ---
-name: runway-sitcom
+name: sitcom-studio
 license: MIT
 description: Create original sitcoms from a premise, photographs or a blank page. Use for casting, set design, reusable exterior openings, timed comedy scripts, optional 1990s American sitcom writing, three preflight checks, and approved HappyWan production through the Runway CLI. Adapt to the creator’s language.
 ---

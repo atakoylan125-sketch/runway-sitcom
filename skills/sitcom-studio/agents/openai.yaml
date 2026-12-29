@@ -1,7 +1,7 @@
 interface:
   display_name: "Sitcom Studio"
   short_description: "Design a cast and set, write, check and film a sitcom"
-  default_prompt: "Use $runway-sitcom to guide me from my first idea to a sitcom pilot with my own cast and set."
+  default_prompt: "Use $sitcom-studio to guide me from my first idea to a sitcom pilot with my own cast and set."
   icon_small: "./assets/icon.png"
   icon_large: "./assets/icon.png"
   brand_color: "#FF633E"

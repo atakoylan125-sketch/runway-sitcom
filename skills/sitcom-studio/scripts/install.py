@@ -8,7 +8,9 @@ from pathlib import Path
 from uuid import uuid4
 
 SOURCE = Path(__file__).resolve().parents[1]
-NAME = "runway-sitcom"
+NAME = "sitcom-studio"
+# Recognize version 1 only when migrating an existing installation.
+LEGACY_NAME = "runway-sitcom"
 # Use the same explicit list for the hosted-chat ZIP and local installations.
 FILES = (
     "SKILL.md",
@@ -41,44 +43,59 @@ def files():
         yield rel, src
 
 
-def location(host):
+def destination(host):
     home = Path.home()
-    shared = home / ".agents/skills" / NAME
+    shared = home / ".agents/skills"
     if host == "claude":
-        return home / ".claude/skills" / NAME
-    if host == "codex":
-        previous = Path(os.environ.get("CODEX_HOME") or home / ".codex") / "skills" / NAME
-        if previous.exists() and shared.exists() and previous.resolve() != shared.resolve():
-            raise ValueError("Found two Codex installations. Keep only one before updating.")
-        return previous if previous.exists() else shared
-    if host == "gemini":
-        return shared if shared.exists() else home / ".gemini/skills" / NAME
-    raise ValueError("Choose claude, codex or gemini.")
+        folders = [home / ".claude/skills"]
+    elif host == "codex":
+        codex = Path(os.environ.get("CODEX_HOME") or home / ".codex") / "skills"
+        folders = [shared, codex]
+    elif host == "gemini":
+        folders = [home / ".gemini/skills", shared]
+    else:
+        raise ValueError("Choose claude, codex or gemini.")
+    existing = set()
+    for folder in folders:
+        for name in (NAME, LEGACY_NAME):
+            path = folder / name
+            if path.is_symlink():
+                raise ValueError(f"Linked installation at {path}. Update through its original installer.")
+            if path.exists():
+                existing.add(path.resolve())
+    if len(existing) > 1:
+        raise ValueError("Found multiple installations. Keep one before updating.")
+    current = next(iter(existing), None)
+    directory = current.parent if current else folders[0]
+    return directory / NAME, current
+
+
+def location(host):
+    return destination(host)[0]
 
 
 def install(host, update=False):
     entries = list(files())
-    dest = location(host)
-    if dest.is_symlink():
-        raise ValueError(f"Linked installation at {dest}. Update through its original installer.")
+    dest, current = destination(host)
     if dest.resolve() == SOURCE:
         print(f"Already running from {dest}")
         return
-    if dest.exists():
-        manifest = dest / "SKILL.md"
+    if current:
+        manifest = current / "SKILL.md"
         if (
-            not manifest.is_file()
-            or f"name: {NAME}" not in manifest.read_text(encoding="utf-8").splitlines()
+            manifest.is_symlink()
+            or not manifest.is_file()
+            or f"name: {current.name}" not in manifest.read_text(encoding="utf-8").splitlines()
         ):
-            raise ValueError(f"Unrecognized directory {dest}. No changes made.")
-        if all(
+            raise ValueError(f"Unrecognized directory {current}. No changes made.")
+        if current == dest and all(
             (dest / rel).is_file() and (dest / rel).read_bytes() == src.read_bytes()
             for rel, src in entries
         ):
             print(f"Already current at {dest}")
             return
         if not update:
-            raise ValueError(f"Existing version at {dest}. Use --update to back it up and replace it.")
+            raise ValueError("Existing installation. Use --update to back it up and migrate.")
 
     dest.parent.mkdir(parents=True, exist_ok=True)
     backup = None
@@ -88,17 +105,19 @@ def install(host, update=False):
             target = pending / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, target)
-        if dest.exists():
-            if not update:
-                raise ValueError("Installation appeared during setup. Stop and inspect it.")
+        if destination(host) != (dest, current):
+            raise ValueError("Installation changed during setup. Stop and inspect it.")
+        if current:
             backup = dest.parent.parent / "skill-backups" / f"{NAME}-{uuid4().hex[:10]}"
             backup.parent.mkdir(exist_ok=True)
-            dest.rename(backup)
+            current.rename(backup)
         try:
+            if dest.exists() or dest.is_symlink():
+                raise FileExistsError(dest)
             pending.rename(dest)
         except OSError:
-            if backup and not dest.exists():
-                backup.rename(dest)
+            if backup and not current.exists() and not current.is_symlink():
+                backup.rename(current)
             raise
     if backup:
         print(f"Previous copy saved at {backup}")
